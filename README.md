@@ -8,8 +8,6 @@ The task is to answer expert questions about the **IFMIF-DONES** fusion neutron 
 specialised **AI research papers** with a fixed open-weight model (Olmo-3.1-32B-Instruct), offline, on
 one H100 and within one hour. The model is not modified; the system adapts *what the model reads*.
 
-The paper is in [`paper/main.tex`](paper/main.tex) (IEEE conference format; compile with pdfLaTeX or
-upload the folder to Overleaf).
 
 ## The system in brief
 
@@ -35,7 +33,6 @@ proxy_corpus/
   layer_a_manifest.csv, MANUAL_DOWNLOADS.md   list and sources of the 99 public PDFs of the proxy corpus
   analysis/          offline evaluation scripts (see below) and question sets; reports go to out/
 sample/              sample questions and source sites from the official starter kit
-paper/               methodology paper (LaTeX)
 ```
 
 ## Building a submission
