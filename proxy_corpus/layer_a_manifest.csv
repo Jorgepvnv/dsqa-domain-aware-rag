@@ -1,0 +1,30 @@
+doc_id,sample_qids,domain,title,year,source_site,url
+onesearch,11,AI,OneSearch: Unified End-to-End Generative Framework for E-commerce Search,2025,arxiv.org,https://arxiv.org/pdf/2509.03236
+zerodiff,20,AI,ZeroDiff: Solidified Visual-Semantic Correlation in Zero-Shot Learning,2024,arxiv.org,https://arxiv.org/pdf/2406.02929
+mamba,25,AI,Mamba: Linear-Time Sequence Modeling with Selective State Spaces,2023,arxiv.org,https://arxiv.org/pdf/2312.00752
+simclr,22,AI,A Simple Framework for Contrastive Learning of Visual Representations,2020,arxiv.org,https://arxiv.org/pdf/2002.05709
+onb_macf,12,AI,Overlap Number of Balls Model-Agnostic CounterFactuals (ONB-MACF),2024,arxiv.org,https://arxiv.org/pdf/2405.12326
+gpais,24,AI,General Purpose Artificial Intelligence Systems (GPAIS),2023,arxiv.org,https://arxiv.org/pdf/2307.14283
+revel,14,AI,REVEL Framework to measure Local Linear Explanations for black-box models,2022,arxiv.org,https://arxiv.org/pdf/2211.06154
+krum,23,AI,Byzantine-Tolerant Machine Learning (Krum),2017,proceedings.neurips.cc,https://arxiv.org/pdf/1703.02757
+winstat,15|19,AI,WinStat: window-statistics positional encodings for Transformers,2025,mdpi.com,https://www.preprints.org/manuscript/202511.0197/v1/download
+lush,13,AI,Properties of lush spaces and applications to Banach spaces with numerical index 1,2009,impan.pl,https://www.ugr.es/local/mmartins/Curriculum/Papers/2009-BKMM-lush.pdf
+fcm_unveiling,16|17,AI,Unveiling the Dynamic Behavior of Fuzzy Cognitive Maps,2021,sciencedirect/ieee,https://documentserver.uhasselt.be/bitstream/1942/35890/2/FCMStateSpace-TFS%20%281%29.pdf
+fcm_shrink,16|17,AI,Theoretical analysis of the state space of FCMs using shrink functions (candidate),2021,?,https://documentserver.uhasselt.be/bitstream/1942/39032/1/TCS_2021_2_2_005.pdf
+fcm_classif,16,AI,Classification and Feature Transformation with Fuzzy Cognitive Maps (candidate),2021,arxiv.org,https://arxiv.org/pdf/2103.05124
+dones_otr_bif,1|2,DONES,IPAC'26 WEP6074 beam-on-target diagnostics OTR vs BIF (candidate),2026,indico.jacow.org,https://indico.jacow.org/event/95/contributions/13969/attachments/2372/8717/WEP6074_edited_version.pdf
+dones_kenjo_fec25,3|4|5,DONES,Kenjo IAEA FEC 2025 Li loop activation inventories (candidate),2025,conferences.iaea.org,https://conferences.iaea.org/event/392/papers/36101/files/13392-IAEA_FEC_2025_Manuscript_kenjo_01.pdf
+dones_qiu_fec25,4|10,DONES,Qiu IAEA FEC 2025 DONES neutronics (candidate),2025,conferences.iaea.org,https://conferences.iaea.org/event/392/papers/36142/files/13648-FEC2025_manuscript_Yuefeng_Qiu_DONES_neutronics_v0.2.pdf
+dones_ics_euf,7|8,DONES,EUROfusion WPENS ICS lithium purification (candidate),2018,scipub.euro-fusion.org,https://scipub.euro-fusion.org/wp-content/uploads/eurofusion/WPENSCPR18_19806_submitted-4.pdf
+nf25_lithium_systems,6|7|8,DONES,The lithium systems of the IFMIF-DONES facility (Nucl. Fusion 2025),2025,iopscience.iop.org,https://iopscience.iop.org/article/10.1088/1741-4326/adc284/pdf
+nf25_remote_maint,3|4,DONES,Remote maintenance in IFMIF-DONES: current status and future development program (Nucl. Fusion 2025),2025,iopscience.iop.org,https://fulir.irb.hr/11932/1/Miccich%C3%A8_2025_Nucl._Fusion_65_122007.pdf
+eveda_eda_arxiv,2|9,DONES,The accomplishment of the Engineering Design Activities of IFMIF/EVEDA,2015,arxiv.org,https://arxiv.org/pdf/2112.14211
+nf25_accelerator_status,1,DONES,Overview and current status of the IFMIF-DONES accelerator systems (Nucl. Fusion 2025),2025,iopscience.iop.org,https://publikationen.bibliothek.kit.edu/1000187159/169658407
+nf25_test_systems,-,DONES,Update on the status of the IFMIF-DONES test systems (Nucl. Fusion 2025),2025,iopscience.iop.org,https://publikationen.bibliothek.kit.edu/1000187180/169650855
+nf25_control_arch,-,DONES,The IFMIF-DONES control architecture (Nucl. Fusion 2025),2025,iopscience.iop.org,https://vbn.aau.dk/ws/files/823742338/Cappelli_2025_Nucl._Fusion_65_122003.pdf
+nf25_w_cu_irradiation,-,DONES,Irradiating tungsten and Cu-alloys in IFMIF-DONES (Nucl. Fusion 2025),2025,iopscience.iop.org,https://publikationen.bibliothek.kit.edu/1000188967/171138387
+nf26_eveda_outlook,-,DONES,Overview of achievements and outlook of the IFMIF/EVEDA project (Nucl. Fusion 2026),2026,iopscience.iop.org,https://publikationen.bibliothek.kit.edu/1000197428/190965283
+nf21_dones_evolution,-,DONES,The IFMIF-DONES fusion oriented neutron source: evolution of the design (Nucl. Fusion 2021),2021,iopscience.iop.org,https://publikationen.bibliothek.kit.edu/1000143120/146773073
+dones_target_diag_hb23,1|2,DONES,Challenges of target and irradiation diagnostics of the IFMIF-DONES facility (HB2023),2023,proceedings.jacow.org,https://proceedings.jacow.org/hb2023/papers/wec1c2.pdf
+dones_hebt_ipac22,-,DONES,Status of the engineering design of the IFMIF-DONES HEBT (IPAC'22),2022,proceedings.jacow.org,https://proceedings.jacow.org/ipac2022/papers/thpost035.pdf
+dones_beamdiag_inspire,1|2,DONES,Beam diagnostics for the multi-MW hadron linac IFMIF/DONES,?,inspirehep.net,https://inspirehep.net/files/e19568173d2df2945cb9c2e1034695d7

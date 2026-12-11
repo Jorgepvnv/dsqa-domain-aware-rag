@@ -1,0 +1,588 @@
+[
+ {
+  "id": 101,
+  "type": "factual",
+  "doc": "Pinna_2025",
+  "question": "What inherent availability is required for the Lithium Target Facility of IFMIF-DONES?",
+  "facts": [
+   [
+    "Lithium Target Facility\\s+94%"
+   ]
+  ],
+  "answer_check": [
+   "94 ?%"
+  ]
+ },
+ {
+  "id": 102,
+  "type": "procedural",
+  "doc": "Pinna_2025",
+  "question": "If we multiply the inherent availability requirements of the DONES accelerator facility and of the test facility, what combined availability do we get?",
+  "facts": [
+   [
+    "Accelerator Facility\\s+87%",
+    "Test Facility\\s+96%"
+   ]
+  ],
+  "answer_check": [
+   "83\\.5"
+  ]
+ },
+ {
+  "id": 103,
+  "type": "factual",
+  "doc": "Pinna_2025",
+  "question": "Which HVAC subsystem of IFMIF-DONES has the lowest reliability over 20 years when no preventive maintenance is done, and what is that reliability?",
+  "facts": [
+   [
+    "Nuclear\\s+98\\.73%\\s+99\\.97%\\s+0\\.59%"
+   ]
+  ],
+  "answer_check": [
+   "nuclear",
+   "0\\.59 ?%"
+  ]
+ },
+ {
+  "id": 104,
+  "type": "factual",
+  "doc": "Pinna_2025",
+  "question": "What one-year reliability was obtained for the High Flux Test Module in the RAMI analysis of the DONES test systems?",
+  "facts": [
+   [
+    "HFTM\\s+12\\.2%"
+   ]
+  ],
+  "answer_check": [
+   "12\\.2 ?%"
+  ]
+ },
+ {
+  "id": 105,
+  "type": "comparative",
+  "doc": "Pinna_2025",
+  "question": "How did the one-year reliability of the whole DONES Lithium Facility system change between the earlier RAMI study and the latest one?",
+  "facts": [
+   [
+    "Lithium Facility System\\s+17\\.97%"
+   ],
+   [
+    "Lithium Facility System\\s+70\\.3%"
+   ]
+  ],
+  "answer_check": [
+   "17\\.97",
+   "70\\.3"
+  ]
+ },
+ {
+  "id": 106,
+  "type": "factual",
+  "doc": "nf25_accelerator_status",
+  "question": "What are the length and the resonance frequency of the IFMIF-DONES RFQ?",
+  "facts": [
+   [
+    "9\\.78 m",
+    "175 MHz"
+   ]
+  ],
+  "answer_check": [
+   "9\\.78",
+   "175 ?MHz"
+  ]
+ },
+ {
+  "id": 107,
+  "type": "procedural",
+  "doc": "nf25_accelerator_status",
+  "question": "How much of the total RF power fed to the DONES RFQ is not dissipated in the cavity walls?",
+  "facts": [
+   [
+    "Pdis\\s+585 kW",
+    "1345 kW"
+   ]
+  ],
+  "answer_check": [
+   "760 ?kW"
+  ]
+ },
+ {
+  "id": 108,
+  "type": "factual",
+  "doc": "nf25_accelerator_status",
+  "question": "What is the unloaded quality factor of the IFMIF-DONES RFQ cavity?",
+  "facts": [
+   [
+    "Q0\\s+12 800"
+   ]
+  ],
+  "answer_check": [
+   "12[ ,.]?800"
+  ]
+ },
+ {
+  "id": 109,
+  "type": "factual",
+  "doc": "nf25_accelerator_status / Ibarra_2018",
+  "question": "What deuteron energy is reached at the exit of each cryomodule of the IFMIF-DONES SRF linac?",
+  "facts": [
+   [
+    "8\\.3",
+    "13\\.9",
+    "30\\.3"
+   ]
+  ],
+  "answer_check": [
+   "8\\.3",
+   "13\\.9",
+   "30\\.3"
+  ]
+ },
+ {
+  "id": 110,
+  "type": "factual",
+  "doc": "nf25_accelerator_status / dones_hebt_ipac22",
+  "question": "What is the beam dynamics length between the SRF linac and the lithium target in IFMIF-DONES?",
+  "facts": [
+   [
+    "48\\.8 m"
+   ]
+  ],
+  "answer_check": [
+   "48\\.8"
+  ]
+ },
+ {
+  "id": 111,
+  "type": "factual",
+  "doc": "nf25_accelerator_status / dones_hebt_ipac22",
+  "question": "For what average power is the IFMIF-DONES beam dump designed, compared with its peak power?",
+  "facts": [
+   [
+    "(BD|Beam Dump) av(erage|g\\.) power\\s+(&lt;|<)?\\s*50 kW"
+   ]
+  ],
+  "answer_check": [
+   "50 ?kW"
+  ]
+ },
+ {
+  "id": 112,
+  "type": "factual",
+  "doc": "nf25_accelerator_status",
+  "question": "What average power density on the lithium target is required for the DONES deuteron beam?",
+  "facts": [
+   [
+    "480 W mm-2"
+   ]
+  ],
+  "answer_check": [
+   "480 ?W"
+  ]
+ },
+ {
+  "id": 113,
+  "type": "factual",
+  "doc": "nf25_accelerator_status / Akagi_2024",
+  "question": "What D+ current must the injector deliver out of the LEBT in IFMIF-DONES?",
+  "facts": [
+   [
+    "Iout \\(mA\\)\\s+140"
+   ],
+   [
+    "D\\+ current\\s+140 mA"
+   ]
+  ],
+  "answer_check": [
+   "140 ?mA"
+  ]
+ },
+ {
+  "id": 114,
+  "type": "procedural",
+  "doc": "nf25_accelerator_status",
+  "question": "By how much does the required power of the DONES RF system drop if its global efficiency rises from 60% to 65%?",
+  "facts": [
+   [
+    "60\\s+11\\.8",
+    "65\\s+10\\.9"
+   ]
+  ],
+  "answer_check": [
+   "0\\.9\\d* ?MW|9\\d\\d ?kW"
+  ]
+ },
+ {
+  "id": 115,
+  "type": "factual",
+  "doc": "nf25_lithium_systems",
+  "question": "What flow rate goes through the purification branch of the DONES Impurity Control System?",
+  "facts": [
+   [
+    "1\\.95 l s-1"
+   ]
+  ],
+  "answer_check": [
+   "1\\.95"
+  ]
+ },
+ {
+  "id": 116,
+  "type": "factual",
+  "doc": "nf25_lithium_systems",
+  "question": "What is the maximum nitrogen content allowed in the lithium of the IFMIF-DONES loop?",
+  "facts": [
+   [
+    "N content in Li\\s+⩽\\s*30 wppm"
+   ]
+  ],
+  "answer_check": [
+   "30 ?(wppm|weight parts|ppm)"
+  ]
+ },
+ {
+  "id": 117,
+  "type": "procedural",
+  "doc": "nf25_lithium_systems",
+  "question": "What is the temperature drop of the lithium across the first heat exchanger (HX1) of IFMIF-DONES?",
+  "facts": [
+   [
+    "inlet temp\\.\\s+◦C\\s+318",
+    "outlet\\s+temp\\.\\s+◦C\\s+300"
+   ]
+  ],
+  "answer_check": [
+   "\\b18(\\.0)? ?(°|◦|deg|K\\b|C\\b)"
+  ]
+ },
+ {
+  "id": 118,
+  "type": "factual",
+  "doc": "nf25_lithium_systems",
+  "question": "What is the logarithmic mean temperature difference of HX1 in the DONES lithium loop?",
+  "facts": [
+   [
+    "LMDT\\s+◦C\\s+67\\.2"
+   ]
+  ],
+  "answer_check": [
+   "67\\.2"
+  ]
+ },
+ {
+  "id": 119,
+  "type": "comparative",
+  "doc": "eveda_eda_arxiv",
+  "question": "In the IFMIF/EVEDA engineering design, what were the lithium inlet and outlet temperatures of the primary heat exchanger?",
+  "facts": [
+   [
+    "Primary HX Shell Lithium\\s+49\\.7\\s+298\\s+250"
+   ]
+  ],
+  "answer_check": [
+   "298",
+   "250"
+  ]
+ },
+ {
+  "id": 120,
+  "type": "factual",
+  "doc": "eveda_eda_arxiv",
+  "question": "What nominal beam energy and current on target were specified for the IFMIF lithium facility?",
+  "facts": [
+   [
+    "40 MeV/250 mA"
+   ]
+  ],
+  "answer_check": [
+   "40 ?MeV",
+   "250 ?mA"
+  ]
+ },
+ {
+  "id": 121,
+  "type": "factual",
+  "doc": "eveda_eda_arxiv",
+  "question": "What was the mean estimated cost of the IFMIF operation phase in the Monte Carlo cost simulation?",
+  "facts": [
+   [
+    "Operation phase\\s+2977"
+   ]
+  ],
+  "answer_check": [
+   "2[ ,.]?977"
+  ]
+ },
+ {
+  "id": 122,
+  "type": "procedural",
+  "doc": "Qiu_2025",
+  "question": "What fraction of the heat deposited in the DONES lithium target comes from neutrons and photons rather than from the deuteron beam?",
+  "facts": [
+   [
+    "4855\\.9",
+    "10\\.37"
+   ]
+  ],
+  "answer_check": [
+   "0\\.21|0\\.2 ?%"
+  ]
+ },
+ {
+  "id": 123,
+  "type": "comparative",
+  "doc": "Qiu_2025",
+  "question": "How much denser is the heavy concrete considered for IFMIF-DONES shielding than the ordinary concrete?",
+  "facts": [
+   [
+    "Density \\[g cm-3 \\]\\s+2\\.55\\s+3\\.94"
+   ]
+  ],
+  "answer_check": [
+   "1\\.5[45]|5[45](\\.\\d)? ?%|1\\.39 ?g"
+  ]
+ },
+ {
+  "id": 124,
+  "type": "factual",
+  "doc": "Qiu_2025",
+  "question": "What Ar-41 saturation activity is calculated for the empty room in the DONES CER when ventilation is on?",
+  "facts": [
+   [
+    "Empty room\\s+1\\.32.10 8\\s+1\\.22\\s+1\\.36.10 7"
+   ]
+  ],
+  "answer_check": [
+   "1\\.36"
+  ]
+ },
+ {
+  "id": 125,
+  "type": "factual",
+  "doc": "Kenjo_2026",
+  "question": "What iron concentration was measured in the lithium of the EVEDA lithium test loop and used for the activation calculations?",
+  "facts": [
+   [
+    "3850 h",
+    "Fe Ni Cu"
+   ]
+  ],
+  "answer_check": [
+   "\\b63\\b"
+  ]
+ },
+ {
+  "id": 126,
+  "type": "factual",
+  "doc": "Kenjo_2026",
+  "question": "What stack flow rate is required in the tritium release case where both detritiation systems are off-normal?",
+  "facts": [
+   [
+    "6\\.85 × 10 3"
+   ]
+  ],
+  "answer_check": [
+   "6\\.85|6[ ,.]?850|7 ?(×|x) ?10"
+  ]
+ },
+ {
+  "id": 127,
+  "type": "factual",
+  "doc": "Torregrosa-Martin_2025",
+  "question": "What is the maximum individual yearly dose objective for workers in IFMIF-DONES under normal operation?",
+  "facts": [
+   [
+    "2 mSv yr-1",
+    "0\\.5 mSv/shift"
+   ]
+  ],
+  "answer_check": [
+   "\\b2 ?mSv"
+  ]
+ },
+ {
+  "id": 128,
+  "type": "factual",
+  "doc": "Torregrosa-Martin_2025",
+  "question": "What Ar-41 activity is present in the atmosphere of the DONES accelerator rooms?",
+  "facts": [
+   [
+    "Ar41\\s+2\\.4"
+   ]
+  ],
+  "answer_check": [
+   "2\\.4"
+  ]
+ },
+ {
+  "id": 129,
+  "type": "factual",
+  "doc": "Luque_2025",
+  "question": "Above which dose rate is a waste area of IFMIF-DONES classified as a controlled area?",
+  "facts": [
+   [
+    "3\\s+Controlled area"
+   ]
+  ],
+  "answer_check": [
+   "\\b3 ?(µ|μ|u|micro)Sv"
+  ]
+ },
+ {
+  "id": 130,
+  "type": "factual",
+  "doc": "Ruiz_2025",
+  "question": "What share of the total IFMIF-DONES budget corresponds to mechanical components?",
+  "facts": [
+   [
+    "Mechanical components\\s+31\\.78"
+   ]
+  ],
+  "answer_check": [
+   "31\\.78|31\\.8"
+  ]
+ },
+ {
+  "id": 131,
+  "type": "factual",
+  "doc": "Ruiz_2025",
+  "question": "What zero period acceleration has the horizontal SL-2 earthquake at the DONES site for an annual exceedance probability of 1e-4?",
+  "facts": [
+   [
+    "Horizontal TSPG 10-4\\s+6\\.744 0\\.888 0\\.261 3\\.933"
+   ]
+  ],
+  "answer_check": [
+   "3\\.93"
+  ]
+ },
+ {
+  "id": 132,
+  "type": "procedural",
+  "doc": "Ibarra_2018",
+  "question": "How many superconducting cavities are there in total in the IFMIF-DONES SRF linac reference design?",
+  "facts": [
+   [
+    "Number of cavities\\s+1 × 8"
+   ]
+  ],
+  "answer_check": [
+   "\\b46\\b"
+  ]
+ },
+ {
+  "id": 133,
+  "type": "factual",
+  "doc": "nf25_remote_maint",
+  "question": "What maximum load can the telescopic mast of the DONES Access Cell Mast Crane lift?",
+  "facts": [
+   [
+    "Telescope max load\\s+3, 25 t"
+   ]
+  ],
+  "answer_check": [
+   "\\b25 ?t"
+  ]
+ },
+ {
+  "id": 134,
+  "type": "factual",
+  "doc": "dones_hebt_ipac22",
+  "question": "How many QD-A quadrupoles does the DONES HEBT have, and what is their aperture?",
+  "facts": [
+   [
+    "QD-A\\s+55\\s+0,550\\s+9"
+   ]
+  ],
+  "answer_check": [
+   "\\b9\\b",
+   "55 ?mm"
+  ]
+ },
+ {
+  "id": 135,
+  "type": "predictive",
+  "doc": "Rapisarda_2025",
+  "question": "What integral tritium production is obtained with a beryllium reflector and 90% Li-6 enrichment in the IFMIF-DONES breeding blanket mock-up study?",
+  "facts": [
+   [
+    "Integral T-production"
+   ]
+  ],
+  "answer_check": [
+   "\\b(not|no|only|neither|none)\\b"
+  ]
+ },
+ {
+  "id": 136,
+  "type": "predictive",
+  "doc": "Ibarra_2018",
+  "question": "What output current does each of the three IFMIF-DONES accelerators deliver?",
+  "facts": [
+   [
+    "Number of accelerator\\s+1\\s+Upgradable to 2"
+   ]
+  ],
+  "answer_check": [
+   "\\b(one|single|1)\\b[^.]{0,40}accelerator|only one",
+   "125 ?mA"
+  ]
+ },
+ {
+  "id": 137,
+  "type": "comparative",
+  "doc": "nf25_w_cu_irradiation",
+  "question": "How does hydrogen production in the tungsten first wall compare between the DCLL and WCLL DEMO concepts?",
+  "facts": [
+   [
+    "H production \\[H appm/fpy\\] 8\\.59\\s+8\\.64"
+   ]
+  ],
+  "answer_check": [
+   "8\\.59",
+   "8\\.64"
+  ]
+ },
+ {
+  "id": 138,
+  "type": "factual",
+  "doc": "Vazquez_2026",
+  "question": "Which queue is assigned to interlock traffic in the proposed TSN network for DONES remote handling?",
+  "facts": [
+   [
+    "Interlock Q4"
+   ]
+  ],
+  "answer_check": [
+   "\\bQ4\\b"
+  ]
+ },
+ {
+  "id": 139,
+  "type": "factual",
+  "doc": "nf25_control_arch",
+  "question": "How many signals per second is CODAC expected to handle in IFMIF-DONES?",
+  "facts": [
+   [
+    "CODAC No\\s+15 000 -25 000"
+   ]
+  ],
+  "answer_check": [
+   "15[ ,.]?000"
+  ]
+ },
+ {
+  "id": 140,
+  "type": "factual",
+  "doc": "Arbeiter_2025",
+  "question": "What homogeneous pressure was applied in the first mechanical load case of the HFTM analysis?",
+  "facts": [
+   [
+    "6\\.10 bar"
+   ]
+  ],
+  "answer_check": [
+   "6\\.1(0)? ?bar"
+  ]
+ }
+]
